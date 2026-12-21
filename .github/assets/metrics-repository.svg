@@ -123,12 +123,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="155.37544788097108" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="155.37544788097108" y="0" width="147.51580405644808" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="302.89125193741916" y="0" width="74.40074504414015" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="377.29199698155935" y="0" width="53.07655241576056" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="430.3685493973199" y="0" width="16.75543712642547" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="447.1239865237454" y="0" width="12.876013476254682" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="157.02760743231156" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="157.02760743231156" y="0" width="146.71573839217322" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="303.74334582448483" y="0" width="73.99722569319992" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="377.74057151768477" y="0" width="52.78868680408899" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="430.52925832177374" y="0" width="16.664562456958603" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="447.19382077873234" y="0" width="12.806179221267676" height="8" fill="#663399"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -140,7 +140,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>33.78%</div>
+                                <div>34.14%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -151,7 +151,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>16.17%</div>
+                                <div>16.09%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -162,7 +162,7 @@
                                 HTML
                             </div>
                             <small>
-                                <div>3.64%</div>
+                                <div>3.62%</div>
                             </small>
                         </div>
                     </section>
@@ -175,7 +175,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>32.07%</div>
+                                <div>31.89%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -186,7 +186,7 @@
                                 Rust
                             </div>
                             <small>
-                                <div>11.54%</div>
+                                <div>11.48%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -197,7 +197,7 @@
                                 CSS
                             </div>
                             <small>
-                                <div>2.8%</div>
+                                <div>2.78%</div>
                             </small>
                         </div>
                     </section>
